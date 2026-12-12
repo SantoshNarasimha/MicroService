@@ -265,5 +265,3 @@ The project provides practical exposure to:
 - Managing centralized application configurations.
 - Building REST-based service integrations.
 - Understanding scalability and maintainability in distributed systems.
-
---- project useful, consider giving it a star!
